@@ -6,3 +6,4 @@ C:\Users\Administrator\Downloads\PikachuGame_Source\PikachuGame\obj\x86\Debug\Pi
 C:\Users\Administrator\Downloads\PikachuGame_Source\PikachuGame\obj\x86\Debug\PikachuGame.pdb
 C:\Users\Administrator\Downloads\PikachuGame_Source\PikachuGame\obj\x86\Debug\PikachuGame.Form1.resources
 C:\Users\Administrator\Downloads\PikachuGame_Source\PikachuGame\obj\x86\Debug\PikachuGame.csproj.GenerateResource.cache
+C:\Users\Administrator\Downloads\PikachuGame_Source\PikachuGame\obj\x86\Debug\PikachuGame.Properties.Resources.resources

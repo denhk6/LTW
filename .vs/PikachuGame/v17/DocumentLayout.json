@@ -3,19 +3,23 @@
   "WorkspaceRootPath": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|c:\\users\\administrator\\downloads\\pikachugame_source\\pikachugame\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|c:\\users\\administrator\\downloads\\pikachugame_source\\pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|c:\\users\\administrator\\downloads\\pikachugame_source\\pikachugame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|c:\\users\\administrator\\downloads\\pikachugame_source\\pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\pikachugame\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|c:\\users\\administrator\\downloads\\pikachugame_source\\pikachugame\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\properties\\resources.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\pikachugame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B1A1A1A1-B2B2-4C3D-8E9F-0A1B2C3D4E5F}|PikachuGame\\PikachuGame.csproj|solutionrelative:pikachugame\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -31,6 +35,18 @@
             {
               "$type": "Document",
               "DocumentIndex": 3,
+              "Title": "Resources.resx",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Properties\\Resources.resx",
+              "RelativeDocumentMoniker": "PikachuGame\\Properties\\Resources.resx",
+              "ToolTip": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Properties\\Resources.resx",
+              "RelativeToolTip": "PikachuGame\\Properties\\Resources.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2025-10-26T14:16:04.528Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Program.cs",
               "RelativeDocumentMoniker": "PikachuGame\\Program.cs",
@@ -43,33 +59,54 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "Form1.Designer.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Form1.Designer.cs",
               "RelativeDocumentMoniker": "PikachuGame\\Form1.Designer.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Form1.Designer.cs",
               "RelativeToolTip": "PikachuGame\\Form1.Designer.cs",
-              "ViewState": "AQIAAAAAAAAAAAAAAAAAAD4AAAAAAAAA",
+              "ViewState": "AQIAACQAAAAAAAAAAAAowD4AAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-26T11:45:06.612Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Form1.cs",
               "RelativeDocumentMoniker": "PikachuGame\\Form1.cs",
               "ToolTip": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Form1.cs",
               "RelativeToolTip": "PikachuGame\\Form1.cs",
-              "ViewState": "AQIAAAUAAAAAAAAAAAA5wCwAAAAAAAAA",
+              "ViewState": "AQIAAIABAAAAAAAAAAAAAH4AAAAJAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-26T11:07:04.531Z",
               "EditorCaption": ""
-            },
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "FloatingWindowState": {
+        "Id": "542c60de-0f7e-4167-9d25-8b77a52a7365",
+        "Display": 0,
+        "X": -82,
+        "Y": 305,
+        "Width": 1398,
+        "Height": 681,
+        "WindowState": 0
+      },
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Design]",
               "DocumentMoniker": "C:\\Users\\Administrator\\Downloads\\PikachuGame_Source\\PikachuGame\\Form1.cs",
               "RelativeDocumentMoniker": "PikachuGame\\Form1.cs",

@@ -48,7 +48,7 @@
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.ClientSize = new System.Drawing.Size(527, 481);
+            this.ClientSize = new System.Drawing.Size(723, 437);
             this.Controls.Add(this.lblTime);
             this.Controls.Add(this.lblScore);
             this.Name = "Form1";

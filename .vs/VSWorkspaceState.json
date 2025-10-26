@@ -1,7 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\PikachuGame"
   ],
-  "SelectedNode": "\\PikachuGame.sln",
+  "SelectedNode": "\\PikachuGame\\Form1.cs",
   "PreviewInSolutionExplorer": false
 }
